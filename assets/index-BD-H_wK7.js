@@ -1,4 +1,17 @@
-import"./modulepreload-polyfill-P2Xu9kJm.js";var e={heroText:`P5.js学習ページ`,leadText:`p5.jsの実験などを行うページ`,infoText:`現在はvite環境に移行中です。`,btnText:`p5.jsのリファレンス`,repoUrl:`taka1156/p5.js-learning`,btnUrl:`https://p5js.jp/reference/`},t=`<ul>
+import"./modulepreload-polyfill-BnyTyFZV.js";var e={heroText:`P5.js学習ページ`,leadText:`p5.jsの実験などを行うページ`,infoText:`現在はvite環境に移行中です。`,btnText:`p5.jsのリファレンス`,repoUrl:`taka1156/p5.js-learning`,btnUrl:`https://p5js.jp/reference/`};{let{heroText:t,leadText:n,infoText:r,btnText:i,repoUrl:a,btnUrl:o}=e,s=e=>document.getElementById(e);s(`hero`).innerHTML=`
+    <div class="jumbotron">
+    <h1 class="display-5">${t}</h1>
+    <p class="lead">${n}</p>
+    <hr class="my-2">
+    <p>${r}</p>
+    <a class="btn btn-primary btn-lg" href="${o}" role="button">
+    ${i}
+    </a>
+    <div class="mt-3">
+    <a class="text-secondary" href="https://www.github.com/${a}" >GitHub</a>
+    </div>
+    </div>
+   `,s(`md`).innerHTML=`<ul>
 <li>
 <details><summary>図形の描画、色関連</summary>
 <ul>
@@ -45,17 +58,4 @@ import"./modulepreload-polyfill-P2Xu9kJm.js";var e={heroText:`P5.js学習ペー�
 </details>
 </li>
 </ul>
-`;(()=>{let{heroText:n,leadText:r,infoText:i,btnText:a,repoUrl:o,btnUrl:s}=e,c=e=>document.getElementById(e);c(`hero`).innerHTML=`
-    <div class="jumbotron">
-    <h1 class="display-5">${n}</h1>
-    <p class="lead">${r}</p>
-    <hr class="my-2">
-    <p>${i}</p>
-    <a class="btn btn-primary btn-lg" href="${s}" role="button">
-    ${a}
-    </a>
-    <div class="mt-3">
-    <a class="text-secondary" href="https://www.github.com/${o}" >GitHub</a>
-    </div>
-    </div>
-   `,c(`md`).innerHTML=t})();
+`}
